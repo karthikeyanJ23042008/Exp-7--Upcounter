@@ -20,6 +20,8 @@ else count <= count;                // holds present value
 
 ## Design / RTL Program
  
+// gedit up_counter.v
+ 
 module up_counter (
     input  wire       clk,    // clock
     input  wire       rst,    // asynchronous active-high reset
@@ -35,6 +37,7 @@ module up_counter (
             count <= count;          // hold
     end
 endmodule
+
 
 
 ## Testbench Program
